@@ -45,6 +45,7 @@ window.__ModuleLoader__.load({
       { name: '上海', country: '中国', latitude: 31.2304, longitude: 121.4737 },
       { name: '广州', country: '中国', latitude: 23.1291, longitude: 113.2644 },
       { name: '深圳', country: '中国', latitude: 22.5431, longitude: 114.0579 },
+      { name: '天津', country: '中国', latitude: 39.1422, longitude: 117.1767 },
       { name: '杭州', country: '中国', latitude: 30.2741, longitude: 120.1551 },
       { name: '成都', country: '中国', latitude: 30.5728, longitude: 104.0668 },
       { name: '武汉', country: '中国', latitude: 30.5928, longitude: 114.3055 },
